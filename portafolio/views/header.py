@@ -6,21 +6,36 @@ from portafolio.styles.styles import Size
 
 
 def header(data: Data) -> rx.Component:
-    return rx.hstack(
+    return rx.flex(
         rx.avatar(
             src=data.avatar,
-            size=Size.BIG.value
+            fallback=data.name[:1],
+            size=Size.BIG.value,
+            radius="full",
+            border="3px solid var(--blue-9)",
+            flex_shrink="0"
         ),
         rx.vstack(
+            rx.badge(
+                data.skill,
+                size="3",
+                variant="soft"
+            ),
             heading(data.name, True),
-            heading(data.skill),
-            rx.text(
-                rx.icon("map-pin"),
-                data.location,
-                display="inherit"
+            rx.hstack(
+                rx.icon("map-pin", size=16),
+                rx.text(data.location, color_scheme="gray"),
+                align="center",
+                spacing="1"
             ),
             media(data.media),
             spacing=Size.SMALL.value,
+            align_items=["center", "center", "flex-start"]
         ),
-        spacing=Size.DEFAULT.value,
+        flex_direction=["column", "column", "row"],
+        align="center",
+        text_align=["center", "center", "left"],
+        spacing=Size.MEDIUM.value,
+        width="100%",
+        padding_y=Size.DEFAULT.value
     )

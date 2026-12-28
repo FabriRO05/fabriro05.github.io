@@ -1,14 +1,14 @@
 import reflex as rx
 
-from portafolio.styles.styles import EmSize
-
 
 def icon_badge(icon: str) -> rx.Component:
     return rx.badge(
         rx.icon(
             icon,
-            size=32
+            size=26
         ),
         aspect_ratio="1",
-        variant="soft"
+        variant="soft",
+        padding="0.7em",
+        flex_shrink="0"
     )

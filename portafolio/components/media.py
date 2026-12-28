@@ -15,18 +15,23 @@ def media(data: Media) -> rx.Component:
         rx.hstack(
             icon_button(
                 "file-text",
-                data.cv
+                data.cv,
+                "CV"
             ),
             icon_button(
-                "github",
-                data.github
+                "devicon-github-original",
+                data.github,
+                "GitHub"
             ),
             icon_button(
-                "linkedin",
-                data.likedin
+                "devicon-linkedin-plain",
+                data.likedin,
+                "LinkedIn"
             ),
-            spacing=Size.SMALL.value
+            spacing=Size.SMALL.value,
+            wrap="wrap"
         ),
         spacing=Size.SMALL.value,
-        flex_direction=["column", "column", "row"]
+        flex_direction=["column", "column", "row"],
+        align_items=["center", "center", "flex-start"]
     )

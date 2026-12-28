@@ -1,6 +1,15 @@
+assets/external/
+.states
 *.db
 *.py[cod]
 .venv
 .web
 __pycache__/
 public/
+reflex.lock/
+.web/
+.states/
+venv/
+__pycache__/
+AGENTS.md
+CLAUDE.md

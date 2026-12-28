@@ -3,8 +3,27 @@ from portafolio.styles.styles import Size
 
 
 def heading(text: str, h1=False) -> rx.Component:
-    return rx.heading(
-        text,
-        as_="h1" if h1 else "h2",
-        size=Size.BIG.value if h1 else Size.MEDIUM.value
+    if h1:
+        return rx.heading(
+            text,
+            as_="h1",
+            size=Size.BIG.value,
+            letter_spacing="-0.02em"
+        )
+
+    # Titulo de seccion con una barra azul a la izquierda
+    return rx.hstack(
+        rx.box(
+            width="4px",
+            height="1.2em",
+            background="var(--blue-9)",
+            border_radius="4px"
+        ),
+        rx.heading(
+            text,
+            as_="h2",
+            size=Size.MEDIUM.value
+        ),
+        align="center",
+        spacing=Size.SMALL.value
     )

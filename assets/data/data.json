@@ -1,128 +1,242 @@
 {
-    "title": "Thomas A. Anderson (Neo) | Portafolio",
-    "description": "Soy Neo, posiblemente el mejor programador de la historia.",
-    "image": "/avatar.jpg",
-    "avatar": "/avatar.jpg",
-    "name": "Thomas A. Anderson (Neo)",
-    "skill": "Programador, hacker y el Elegido",
-    "location": "Matrix y el mundo real",
+    "title": "Fabrizio Rossato | Portafolio",
+    "description": "Soy Fabri, desarrollador Full Stack.",
+    "image": "/perfil.jpg",
+    "avatar": "/perfil.jpg",
+    "name": "Fabrizio Rossato",
+    "skill": "Desarrollador Full Stack",
+    "location": "Mendoza, Argentina",
     "media": {
-        "email": "neo@metacortex.com",
-        "cv": "/data/cv.pdf",
-        "github": "https://github.com/thomasanderson",
-        "likedin": "https://linkedin.com/in/thomasanderson"
+        "email": "fabriziorossato05@gmail.com",
+        "cv": "/data/miCv.pdf",
+        "github": "https://github.com/FRossat0",
+        "likedin": "https://www.linkedin.com/in/fabrizio-rossato-269ba4439"
     },
-    "about": "Soy un programador inquieto con una doble vida, ya que trabajo en una prestigiosa empresa de software pero también he cometido todos los crímenes informáticos que existen. Tengo la sensación de que nada es lo que parece ser.",
-    "technologies": [
-        {
-            "icon": "devicon-devicon-plain",
-            "name": "Binario"
-        },
-        {
-            "icon": "devicon-devicon-plain",
-            "name": "Ensamblador"
-        },
-        {
-            "icon": "devicon-devicon-plain",
-            "name": "COBOL"
-        },
-        {
-            "icon": "devicon-c-plain",
-            "name": "C"
-        },
-        {
-            "icon": "devicon-python-plain",
-            "name": "Python"
-        }
-    ],
+    "about": "Desarrollador Full Stack con conocimientos en desarrollo web frontend y backend. Proactivo, responsable y orientado a la resolución de problemas, con facilidad para aprender nuevas tecnologías y adaptarme a distintos entornos. Destaco por mi trabajo en equipo, comunicación efectiva, organización y compromiso con la mejora continua.",
+    "technologies": {
+        "Frontend": [
+            {
+                "icon": "devicon-html5-plain",
+                "name": "HTML5"
+            },
+            {
+                "icon": "devicon-css3-plain",
+                "name": "CSS3"
+            },
+            {
+                "icon": "devicon-javascript-plain",
+                "name": "JavaScript"
+            },
+            {
+                "icon": "devicon-react-plain",
+                "name": "React"
+            }
+        ],
+        "Backend": [
+            {
+                "icon": "devicon-python-plain",
+                "name": "Python"
+            },
+            {
+                "icon": "devicon-fastapi-plain",
+                "name": "FastAPI"
+            },
+            {
+                "icon": "devicon-flask-original",
+                "name": "Flask"
+            }
+        ],
+        "Bases de datos": [
+            {
+                "icon": "devicon-mysql-plain",
+                "name": "MySQL"
+            },
+            {
+                "icon": "devicon-mongodb-plain",
+                "name": "MongoDB"
+            }
+        ],
+        "Herramientas": [
+            {
+                "icon": "devicon-git-plain",
+                "name": "Git"
+            },
+            {
+                "icon": "devicon-github-original",
+                "name": "GitHub"
+            },
+            {
+                "icon": "devicon-docker-plain",
+                "name": "Docker"
+            },
+            {
+                "icon": "devicon-vscode-plain",
+                "name": "VS Code"
+            }
+        ]
+    },
     "experience": [
         {
-            "icon": "terminal",
-            "title": "Metacortex",
-            "subtitle": "Programador",
-            "description": "Programo software respetable desde un cubículo.",
-            "date": "1999"
-        },
-        {
-            "icon": "rabbit",
-            "title": "Nebuchadnezzar",
-            "subtitle": "El Elegido",
-            "description": "Me encargo de salvar el mundo.",
-            "date": "1999 - Actualidad"
+            "icon": "trophy",
+            "title": "Hackathon — EDUTECH MENDOZA",
+            "subtitle": "Participante",
+            "description": "Desarrollo de una solución tecnológica en equipo dentro de un tiempo limitado: diseño, desarrollo y resolución de problemas, con metodologías ágiles para organizar tareas. Presentación y demostración del proyecto ante evaluadores.",
+            "date": "2026"
         }
     ],
     "projects": [
         {
-            "icon": "bar-chart-4",
-            "title": "Software random",
-            "subtitle": "Software propiedad de Metacortex",
-            "description": "Herramienta para hacer rico a otras personas.",
+            "icon": "plane",
+            "title": "TeamTransit",
+            "subtitle": "Vuelos y alojamientos del Mundial 2026",
+            "description": "Aplicación web para visualizar los vuelos, estadios y alojamientos de las selecciones del Mundial 2026. Incluye registro y login de usuarios, panel de administración y API con CRUD. Desarrollé los modelos, rutas y controladores de Stadium y Team, la vista de vuelos y la documentación.",
             "technologies": [
                 {
                     "icon": "devicon-python-plain",
                     "name": "Python"
                 },
                 {
-                    "icon": "devicon-django-plain",
-                    "name": "Django"
+                    "icon": "devicon-flask-original",
+                    "name": "Flask"
+                },
+                {
+                    "icon": "devicon-mysql-plain",
+                    "name": "MySQL"
+                },
+                {
+                    "icon": "devicon-bootstrap-plain",
+                    "name": "Bootstrap"
                 }
             ],
             "image": "/project_1.jpg",
-            "url": "https://matrix.fandom.com/wiki/MetaCortex",
-            "github": "https://github.com/thomasanderson"
+            "url": "https://github.com/adrianoop03/vuelos_estadia",
+            "github": "https://github.com/adrianoop03/vuelos_estadia"
         },
         {
-            "icon": "bug-off",
-            "title": "Hackeo Matrix",
-            "subtitle": "Mi obra maestra",
-            "description": "Migración del Matrix al mundo real y hackeo del sistema ficticio para salvar a la humanidad.",
+            "icon": "pill",
+            "title": "Sistema de Gestión para Farmacia",
+            "subtitle": "Trabajo Práctico de Programación II",
+            "description": "Aplicación web cliente-servidor para administrar medicamentos, categorías y empleados, con dashboard, validaciones y API REST. Desarrollé las pantallas de empleados, medicamentos y categorías del frontend.",
             "technologies": [
                 {
-                    "icon": "devicon-devicon-plain",
-                    "name": "Binario"
+                    "icon": "devicon-react-plain",
+                    "name": "React"
+                },
+                {
+                    "icon": "devicon-materialui-plain",
+                    "name": "Material UI"
+                },
+                {
+                    "icon": "devicon-flask-original",
+                    "name": "Flask"
+                },
+                {
+                    "icon": "devicon-mysql-plain",
+                    "name": "MySQL"
                 }
             ],
             "image": "/project_2.jpg",
-            "url": "https://matrix.fandom.com/wiki/Wiki",
-            "github": "https://github.com/thomasanderson"
+            "url": "https://github.com/adrianoop03/farmacia",
+            "github": "https://github.com/adrianoop03/farmacia"
+        },
+        {
+            "icon": "shield",
+            "title": "InGuard",
+            "subtitle": "Cuidado conectado para pacientes",
+            "description": "Aplicación web fullstack de cuidado conectado para acompañar pacientes: gestión de medicamentos, alarmas de toma, contactos de emergencia y sincronización offline-first, con roles de paciente y cuidador. Desarrollé parte del backend: alarmas con patrón Observer, modelos con patrón Repository y la documentación de seguridad.",
+            "technologies": [
+                {
+                    "icon": "devicon-python-plain",
+                    "name": "Python"
+                },
+                {
+                    "icon": "devicon-flask-original",
+                    "name": "Flask"
+                },
+                {
+                    "icon": "devicon-mongodb-plain",
+                    "name": "MongoDB"
+                },
+                {
+                    "icon": "devicon-react-plain",
+                    "name": "React"
+                },
+                {
+                    "icon": "devicon-javascript-plain",
+                    "name": "JavaScript"
+                }
+            ],
+            "image": "",
+            "url": "https://github.com/LautaroTonini/InGuard",
+            "github": "https://github.com/LautaroTonini/InGuard"
+        },
+        {
+            "icon": "swords",
+            "title": "Damn Beast",
+            "subtitle": "Videojuego 2D de acción sobre un cazador de criaturas",
+            "description": "Videojuego de acción 2D desarrollado en grupo con Python y Pygame. Incluye combate, enemigos con IA, niveles con mapas TMX, HUD, menús y ranking de puntuaciones en SQLite. Aplicamos patrones de diseño como State, Observer, Strategy, Command, Repository y Singleton.",
+            "technologies": [
+                {
+                    "icon": "devicon-python-plain",
+                    "name": "Python"
+                },
+                {
+                    "icon": "",
+                    "name": "Pygame"
+                },
+                {
+                    "icon": "devicon-sqlite-plain",
+                    "name": "SQLite"
+                }
+            ],
+            "image": "/project_4.jpg",
+            "url": "https://github.com/FabriRO05/Blood_project",
+            "github": "https://github.com/FabriRO05/Blood_project"
+        },
+        {
+            "icon": "wine",
+            "title": "BarFlow",
+            "subtitle": "Calculador y gestor inteligente de bebidas",
+            "description": "Aplicación web para planificar las bebidas de eventos, gestionar el inventario por local y hacer seguimiento de compras y recepciones. Calcula cantidades según invitados, tipo de evento y duración, y usa Gemini solo para recomendaciones. Backend con arquitectura MVC (servicios y repositorios). Proyecto en desarrollo.",
+            "technologies": [
+                {
+                    "icon": "devicon-python-plain",
+                    "name": "Python"
+                },
+                {
+                    "icon": "devicon-flask-original",
+                    "name": "Flask"
+                },
+                {
+                    "icon": "devicon-react-plain",
+                    "name": "React"
+                },
+                {
+                    "icon": "devicon-vitejs-plain",
+                    "name": "Vite"
+                },
+                {
+                    "icon": "devicon-mysql-plain",
+                    "name": "MySQL"
+                },
+                {
+                    "icon": "",
+                    "name": "Gemini"
+                }
+            ],
+            "image": "/project_5.jpg",
+            "url": "https://github.com/FabriRO05/BarFlow",
+            "github": "https://github.com/FabriRO05/BarFlow"
         }
     ],
     "training": [
         {
-            "icon": "backpack",
-            "title": "Central West Junior High",
-            "subtitle": "Una escuela",
-            "description": "Aprendí cosas.",
-            "date": "Indeterminado",
-            "certificate": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
-        },
-        {
             "icon": "graduation-cap",
-            "title": "Owen Patterson High",
-            "subtitle": "Otra escuela",
-            "description": "Aprendí más cosas.",
-            "date": "Indeterminado",
-            "certificate": "https://en.wikipedia.org/wiki/Neo_(The_Matrix)"
-        }
-    ],
-    "extras": [
-        {
-            "image": "/extra_1.jpg",
-            "title": "The Matrix",
-            "description": "Aparecí en esta película.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix"
-        },
-        {
-            "image": "/extra_2.jpg",
-            "title": "The Matrix Reloaded",
-            "description": "Y en esta otra.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded"
-        },
-        {
-            "image": "/extra_3.jpg",
-            "title": "The Matrix Revolutions",
-            "description": "Y en esta más.",
-            "url": "https://en.wikipedia.org/wiki/The_Matrix_Revolutions"
+            "title": "IES 9-023",
+            "subtitle": "Tecnicatura Superior en Desarrollo de Software",
+            "description": "Formación en desarrollo de software.",
+            "date": "Mar 2025 - En curso",
+            "certificate": ""
         }
     ]
 }

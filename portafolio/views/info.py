@@ -7,6 +7,9 @@ from portafolio.styles.styles import Size
 
 
 def info(title: str, info: list[Info]) -> rx.Component:
+    if not info:
+        return rx.fragment()
+
     return rx.vstack(
         heading(title),
         rx.vstack(
