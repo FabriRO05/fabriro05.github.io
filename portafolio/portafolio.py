@@ -45,6 +45,7 @@ def index() -> rx.Component:
 
 
 app = rx.App(
+    enable_state=False,
     stylesheets=STYLESHEETS,
     style=BASE_STYLE,
     theme=rx.theme(
