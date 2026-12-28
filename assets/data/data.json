@@ -1,8 +1,8 @@
 {
     "title": "Fabrizio Rossato | Portafolio",
     "description": "Soy Fabri, desarrollador Full Stack.",
-    "image": "/perfil.jpg",
-    "avatar": "/perfil.jpg",
+    "image": "/data/perfil.jpg",
+    "avatar": "/data/perfil.jpg",
     "name": "Fabrizio Rossato",
     "skill": "Desarrollador Full Stack",
     "location": "Mendoza, Argentina",
@@ -166,7 +166,7 @@
                     "name": "JavaScript"
                 }
             ],
-            "image": "",
+            "image": "/project_3.jpg",
             "url": "https://github.com/LautaroTonini/InGuard",
             "github": "https://github.com/LautaroTonini/InGuard"
         },
