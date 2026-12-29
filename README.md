@@ -2,7 +2,7 @@
 
 Portafolio personal de **Desarrollador Full Stack**, hecho con [Reflex](https://reflex.dev) (Python). Muestra mi perfil, tecnologías, proyectos, experiencia y formación en una página web de diseño oscuro con detalles en azul.
 
-🌐 **Demo:** _[](https://portafolio-dgxps2axl-fabriro05.vercel.app)_
+🌐 **Demo:** _(https://portafolio-dgxps2axl-fabriro05.vercel.app)_
 
 ## Secciones
 
